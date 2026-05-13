@@ -1,0 +1,6 @@
+{
+  "name": "Klik Studio",
+  "description": "Estúdio de fotografia profissional especializado em eventos corporativos, marcas, casamentos e formaturas. Memórias do amanhã.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
