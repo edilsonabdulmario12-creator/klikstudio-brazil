@@ -36,10 +36,10 @@ export const Portfolio = () => {
               <img 
                 src={item.url} 
                 alt={item.title} 
-                className="w-full grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-in-out"
+                className="w-full md:grayscale md:opacity-60 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-in-out"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
                 <span className="text-brand-cyan text-[10px] uppercase tracking-[0.3em] font-bold mb-2">{item.cat}</span>
                 <h3 className="text-2xl font-serif italic text-white">{item.title}</h3>
               </div>

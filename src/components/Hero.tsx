@@ -5,8 +5,8 @@ export const Hero = () => {
   return (
     <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 px-12">
       {/* Background Blobs matching Immersive UI */}
-      <div className="absolute top-[-100px] left-[-100px] w-[400px] h-[400px] bg-blue-600/10 rounded-full blur-[120px] z-0" />
-      <div className="absolute bottom-[-100px] right-[-100px] w-[500px] h-[500px] bg-indigo-900/20 rounded-full blur-[150px] z-0" />
+      <div className="absolute top-[-100px] left-[-100px] w-[400px] h-[400px] bg-brand-cyan/20 rounded-full blur-[120px] z-0" />
+      <div className="absolute bottom-[-100px] right-[-100px] w-[500px] h-[500px] bg-indigo-600/20 rounded-full blur-[150px] z-0" />
 
       <div className="container mx-auto z-10 flex flex-col items-start text-left">
         <motion.div
