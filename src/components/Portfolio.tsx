@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 
 const portfolioItems = [
-  { id: 1, title: 'Corporate Summit', cat: 'Eventos', url: 'https://images.unsplash.com/photo-1540575861501-7ad0582371f3?q=80&w=1200' },
+  { id: 1, title: 'Corporate Summit', cat: 'Eventos', url: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1200' },
   { id: 2, title: 'Eternal Vows', cat: 'Casamentos', url: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1200' },
   { id: 3, title: 'Tech Branding', cat: 'Marcas', url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200' },
   { id: 4, title: 'Grand Celebration', cat: 'Formaturas', url: 'https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=1200' },
